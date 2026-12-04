@@ -8,6 +8,6 @@ Scriptora Pony は、Excel の内容をもとに文書の下書きを作成す�
 
 ## 不具合と要望
 
-[Issues](https://github.com/DimoYuudachi/Scriptora-Pony-Releases/issues) から報告できます。アプリのバージョン、Windows のバージョン、操作手順、実際の結果を添えてください。API キー、ログイン情報、業務ファイル、個人情報は投稿しないでください。
+[Issues](https://github.com/DimoYuudachi/Scriptora-Pony-Releases/issues) から報告できます。
 
 Developed by DimoYuudachi

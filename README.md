@@ -4,7 +4,7 @@ Scriptora Pony は、Excel の内容をもとに文書の下書きを作成す�
 
 ## ダウンロードと更新
 
-**[Windows x64 版をダウンロード（ZIP）](https://github.com/DimoYuudachi/Scriptora-Pony-Releases/releases/download/v0.1.0-alpha.1/ScriptoraPony-alpha-Portable.zip)**
+**[Windows x64 版をダウンロード（ZIP）](https://github.com/DimoYuudachi/Scriptora-Pony-Releases/releases/download/v0.1.0-alpha.2/ScriptoraPony-alpha-Portable.zip)**
 
 ZIP をすべて展開し、`Scriptora Pony` フォルダー内の `Scriptora Pony.exe` を開いてください。更新する場合は [Releases](https://github.com/DimoYuudachi/Scriptora-Pony-Releases/releases) から新しい ZIP をダウンロードしてください。
 
